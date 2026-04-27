@@ -1,0 +1,44 @@
+1. import java.util.HashMap;
+   import java.util.Map;
+
+  public class Main {
+    public static void main(String[] args) {
+        Map<String, Integer> map = new HashMap<String, Integer>();
+
+        map.put("Maths", 90);
+        map.put("Science", 85);
+        map.put("English", 88);
+
+        System.out.println("Map Values:");
+
+        for (String key : map.keySet()) {
+            System.out.println(key + " = " + map.get(key));
+        }
+    }
+}
+Output
+Java
+Map Values:
+Maths = 90
+Science = 85
+English = 88
+2. public class Main {
+    public static void main(String[] args) {
+        try {
+            int a = 10;
+            int b = 0;
+            int result = a / b;
+
+            System.out.println("Result: " + result);
+        } 
+        catch (ArithmeticException e) {
+            System.out.println("Exception handled: Cannot divide by zero");
+        }
+
+        System.out.println("Program continues after exception handling");
+    }
+}
+Output
+Java
+Exception handled: Cannot divide by zero
+Program continues after exception handling
